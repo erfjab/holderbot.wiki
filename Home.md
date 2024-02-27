@@ -24,23 +24,38 @@ When user statistics are sent to you, you'll see three options: "Update," "Qrcod
 > [!Note]
 > Don't worry, before carrying out the deletion operation, you will be asked for confirmation.
 
-</details>
+## 🚀 Create User
 
-🚀 Create User
+Coming Soon
 
-👤 Users
+## 👤 Users
 
-👨🏻‍💻 Admins
+Coming Soon
 
-🎗 Nodes
+## 👨🏻‍💻 Admins
 
-🗃 Templates
+Coming Soon
 
-🎛 Monitoring
+## 🎗 Nodes
 
-🔍 Search
+Coming Soon
 
-💬 Help
+## 🗃 Templates
 
-🖼 QR Code
+Coming Soon
 
+## 🎛 Monitoring
+
+Coming Soon
+
+## 🔍 Search
+
+Coming Soon
+
+## 💬 Help
+
+Coming Soon
+
+## 🖼 QR Code
+
+Coming Soon
