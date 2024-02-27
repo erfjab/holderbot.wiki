@@ -61,4 +61,7 @@ Coming Soon
 
 ## 🖼 QR Code
 
-Coming Soon
+You can receive its barcode by sending any link or text. This feature is not exclusive to v2ray links, and it can provide you with its barcode in code form for any received link. It's quick and simple!
+
+> [!TIP]
+> You can modify the barcode color in the "qr.py" file in the "Function" folder using line 8 (fill_color) with options like red, pink, blue, yellow.
