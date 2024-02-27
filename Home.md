@@ -42,7 +42,10 @@ Coming Soon
 
 ## 🗃 Templates
 
-Coming Soon
+By creating templates, you can easily manage repetitive tasks, such as specifying volume, duration, and inbounds. In the templates section, you can create a new template or delete existing ones. To create a new template, simply click on "➕ Add new template." In the first step, enter the name without spaces, numbers, or icons. Then enter the volume (in gigabytes) and duration (in days), and finally select the inbounds. Each selected inbound marked with ➕ is included, while those marked with ➖ are not. After completing your selection, click "✅ finish" to save the template. To delete a template, simply click on it, and you'll be asked for confirmation. Once confirmed, it will be deleted.
+
+> [!Note]
+> You add/remove templates in this section, but you only use them in the "🚀 Create User" section.
 
 ## 🎛 Monitoring
 
