@@ -8,7 +8,7 @@ Holder Bot is a quick and simple bot designed to address the issue of the lack o
 
 # How can we use it? #
 
-All explanations are complete and clear, but if you still notice any deficiencies or shortcomings in the explanations, please create an issue, and we will address it. Thank you for your cooperation.
+Please return to the main GitHub page of Holder Bot for installation. This page is only for tutorials. All explanations are complete and clear, but if you still notice any deficiencies or shortcomings in the explanations, please create an issue, and we will address it. Thank you for your cooperation.
 
 > [!WARNING]
 > These tutorials are exclusively for version 4. Previous versions are no longer supported.
