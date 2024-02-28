@@ -55,7 +55,7 @@ Coming Soon
 
 Sometimes you may not remember the username completely but want to input a few letters for the bot to find it easily and tell you. Is this what you mean? This capability is specifically designed for searches of this nature, where the bot can list the usernames similar to your input and send them to you.
 
-> [!WARNING]
+> [!Note]
 > This section is not for receiving user statistics. For that purpose, you can refer to the homepage tutorial.
 
 ## 💬 Help
