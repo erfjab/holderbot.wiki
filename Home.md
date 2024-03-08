@@ -49,7 +49,7 @@ Ubuntu servers, and any responsibility for other setups is your own.
 Please use the following command to install on your server:
 
 ```
-cd && cd .. && rm installbeta.sh* && sudo apt install && sudo apt-get install libjpeg-dev && wget https://raw.githubusercontent.com/erfjab/holderbot/main/installbeta.sh && chmod +x installbeta.sh && ./installbeta.sh
+cd && cd .. && rm -f install.sh* || true && sudo apt install && sudo apt-get install libjpeg-dev && wget https://raw.githubusercontent.com/erfjab/holderbot/beta/holderbot.sh && chmod +x holderbot.sh && ./holderbot.sh
 ```
 
 # How to use the bot? # 
@@ -73,6 +73,24 @@ When user statistics are sent to you, you'll see three options: "Update," "Qrcod
 You have two options for creating a user: either through templates or manually. You can create ready-made templates by referring to the 'templates' section in this tutorial and creating your templates. When creating a user, if you click on one of your templates, the inbounds, volume, and time are pre-selected, and you will be asked for your username and the desired number. The bot automatically numbers the usernames and creates the users.
 
 If you want to do this manually, you will be asked for inbounds, volume, and time, which is more suitable for specific cases. Templates speed up your work and allow you to create hundreds of users in a fraction of a second.
+
+## 🎖 Message
+
+Welcome to the Messages section! This feature has been added with sponsorship the [Gray](https://t.me/GrayServer) collection.❤️ You can visit the Gray collection channel and bot for purchasing servers on an hourly and monthly basis, with a wide variety of locations and specifications, accompanied by clean IPs at the lowest prices. Before activating the Messages, you need to create an inbound Shadowsocks with the name "Holderbot" inside the panel:
+
+```
+{
+  "tag": "Holderbot",
+  "listen": "0.0.0.0",
+  "port": 2222,
+  "protocol": "shadowsocks",
+  "settings": {
+    "clients": [],
+    "network": "tcp,udp"
+  }
+}
+```
+Then, inside the host settings of the inbound, we put our desired messages. After applying the changes, inside the Holderbot, we click on the "Change Status" option in the Messages section, and this feature becomes active. Holderbot checks users every 5 seconds and activates the messages for completed users, notifying you accordingly.
 
 ## 👤 Users
 
