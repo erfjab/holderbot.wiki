@@ -49,7 +49,7 @@ Ubuntu servers, and any responsibility for other setups is your own.
 Please use the following command to install on your server:
 
 ```
-cd && cd .. && rm -f install.sh* || true && sudo apt install && sudo apt-get install libjpeg-dev && wget https://raw.githubusercontent.com/erfjab/holderbot/beta/holderbot.sh && chmod +x holderbot.sh && ./holderbot.sh
+cd && cd .. && rm -f install.sh* || true && sudo apt install && sudo apt-get install libjpeg-dev && wget https://raw.githubusercontent.com/erfjab/holderbot/main/holderbot.sh && chmod +x holderbot.sh && ./holderbot.sh
 ```
 
 # How to use the bot? # 
@@ -74,7 +74,7 @@ You have two options for creating a user: either through templates or manually. 
 
 If you want to do this manually, you will be asked for inbounds, volume, and time, which is more suitable for specific cases. Templates speed up your work and allow you to create hundreds of users in a fraction of a second.
 
-## 🎖 Message
+## 🎖 Notice
 
 Welcome to the Messages section! This feature has been added with sponsorship the [Gray](https://t.me/GrayServer) collection.❤️ You can visit the Gray collection channel and bot for purchasing servers on an hourly and monthly basis, with a wide variety of locations and specifications, accompanied by clean IPs at the lowest prices. Before activating the Messages, you need to create an inbound Shadowsocks with the name "Holderbot" inside the panel:
 
